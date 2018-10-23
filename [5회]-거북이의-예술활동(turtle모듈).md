@@ -2,6 +2,9 @@
 [간단한 진단평가! 떨지말고, 자신있게 클릭!](https://goo.gl/forms/NALFqde19BhUQ1Vt1)
 
 ## <오늘의 수업 내용 : turtle모듈>
+
+[05_Python Basic_거북이의예술활동](https://github.com/mightyKsk/2018KyungBock/blob/master/04_Python%20Basic_%EA%B1%B0%EB%B6%81%EC%9D%B4%EC%9D%98%EC%98%88%EC%88%A0%ED%99%9C%EB%8F%99.pdf)
+
 turtle모듈과 반복문, 조건문을 이용한 거북이의 예술활동
 1. 집 짓는 거북이
 2. 다각형을 그리는 거북이
