@@ -6,6 +6,6 @@ Welcome to the 2018 경복고 자연!
 
 [[3회] 조건문(if, if-else, if-elis-else)](https://github.com/mightyKsk/2018KyungBock/wiki/%5B3%ED%9A%8C%5D-%EC%A1%B0%EA%B1%B4%EB%AC%B8(if,-if-else,-if-elif-else))
  
-[4회] 반복문(while, for)
+[반복문(while, for)](https://github.com/mightyKsk/2018KyungBock/wiki/%5B4%ED%9A%8C%5D-%EB%B0%98%EB%B3%B5%EB%AC%B8(while,-for))
 
 [5회] 거북이의 예술활동(turtle모드)
