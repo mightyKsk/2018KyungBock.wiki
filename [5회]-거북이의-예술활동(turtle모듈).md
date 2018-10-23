@@ -14,5 +14,9 @@ turtle모듈과 반복문, 조건문을 이용한 거북이의 예술활동
 
 [(완성된 프로그램을 페북 그룹에 업데이트 하세요!)](https://www.facebook.com/groups/kyungboak.python/)
 
+## <함께한 코드들>
+코드 보러 가기
+
+
 ## <5회 수업 정리하기>
 [수업에 관한 피드백](https://goo.gl/forms/ZUxvHY8ctmbfjq5j2)
