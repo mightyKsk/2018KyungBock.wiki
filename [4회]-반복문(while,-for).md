@@ -1,5 +1,5 @@
 ## <오늘의 수업 내용 : 조건문>
-while, for
+## while, for
 
 [04_Python Basic_반복문](https://github.com/mightyKsk/2018KyungBock/blob/master/03_Python%20Basic_%EB%B0%98%EB%B3%B5%EB%AC%B8.pdf)
 
