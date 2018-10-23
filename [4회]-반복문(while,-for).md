@@ -1,6 +1,6 @@
-## <오늘의 수업 내용 : 조건문>
+## <오늘의 수업 내용 : 반복문>
 
-[04_Python Basic_반복문](https://github.com/mightyKsk/2018KyungBock/blob/master/03_Python%20Basic_%EB%B0%98%EB%B3%B5%EB%AC%B8.pdf)
+[04_Python Basic_반복문(while, for)](https://github.com/mightyKsk/2018KyungBock/blob/master/03_Python%20Basic_%EB%B0%98%EB%B3%B5%EB%AC%B8.pdf)
 
 ## <수업의 프로젝트 : 1 또는 2>
 1. ‘369’ 프로그램 만들기
