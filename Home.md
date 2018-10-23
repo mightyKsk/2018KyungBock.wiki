@@ -20,3 +20,13 @@ Welcome to the 2018 경복고 자연! [(KyungBock_Python그룹 가기)](https://
 
 • 아나콘다 설치 (다양한 라이브러리를 함께 설치 : Jupyter Notebook 포함)
 [https://www.anaconda.com/](https://www.anaconda.com/)
+
+## [참고1 : 파이썬 공부를 위한 웹 사이트 소개]
+• 파이썬코딩도장 : [https://dojang.io/course/view.php?id=3](https://dojang.io/course/view.php?id=3)
+• 점프투파이썬 : [https://wikidocs.net/book/1](https://wikidocs.net/book/1)
+• 쉽게배우는파이썬기초 : [http://pythonstudy.xyz/python/basics](http://pythonstudy.xyz/python/basics)
+• 파이썬라이브러리 :[ https://docs.python.org/3.7/library/index.html]( https://docs.python.org/3.7/library/index.html)
+• 인프런-데이터과학 : [https://www.inflearn.com/course-cat/development/데이터-과학](https://www.inflearn.com/course-cat/development/데이터-과학)
+
+## [참고2 : 파이썬 학습 후 문제를 어마어마하게 많이 풀어보고 싶다면?]
+• 코드업 : [http://codeup.kr/JudgeOnline/index.php](http://codeup.kr/JudgeOnline/index.php)
