@@ -1,1 +1,16 @@
-ㄴ
+## <반복문, 제어문 진단평가>
+[간단한 진단평가! 떨지말고, 자신있게 클릭!](https://goo.gl/forms/NALFqde19BhUQ1Vt1)
+
+## <오늘의 수업 내용 : turtle모드>
+turtle모드에서 반복문, 조건문을 이용한 거북이의 예술활동
+1. 집 짓는 거북이
+2. 다각형을 그리는 거북이
+3. 스파이럴을 그리는 거북이
+
+## <수업의 프로젝트>
+1. 거북이의 예술활동 종결(자신 만의 작품을 만들어보세요!)
+
+[참고 : 꼬마들의 예술활동(유투브 연결)](https://www.youtube.com/watch?v=p3PCJvnXLTk&feature=youtu.be)
+
+## <5회 수업 정리하기>
+[수업에 관한 피드백](https://goo.gl/forms/ZUxvHY8ctmbfjq5j2)
