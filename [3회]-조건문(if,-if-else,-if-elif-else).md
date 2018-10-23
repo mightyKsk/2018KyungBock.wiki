@@ -1,7 +1,7 @@
 ## <오늘의 수업 내용 : 조건문>
-if, if-else, if-elif-else
+## if, if-else, if-elif-else
 
-[02_Python Basic_조건문](https://github.com/mightyKsk/2018KyungBock/blob/master/02_Python%20Basic_%EC%A1%B0%EA%B1%B4%EB%AC%B8.pdf)
+[03_Python Basic_조건문](https://github.com/mightyKsk/2018KyungBock/blob/master/02_Python%20Basic_%EC%A1%B0%EA%B1%B4%EB%AC%B8.pdf)
 
 ## <수업의 프로젝트>
 1. ‘분식집 차림표’ 프로그램 만들기
