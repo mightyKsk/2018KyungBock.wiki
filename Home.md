@@ -32,5 +32,5 @@ Welcome to the 2018 경복고 자연! [(KyungBock_Python그룹 가기)](https://
 
 • 인프런-데이터과학 : [https://www.inflearn.com/course-cat/development/데이터-과학](https://www.inflearn.com/course-cat/development/데이터-과학)
 
-## [참고2 : 파이썬 학습 후 문제를 어마어마하게 많이 풀어보고 싶다면?]
+## [참고2 : 다양한 문제를 풀어보고 싶다면?]
 • 코드업 : [http://codeup.kr/JudgeOnline/index.php](http://codeup.kr/JudgeOnline/index.php)
