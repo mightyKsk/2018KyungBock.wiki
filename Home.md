@@ -9,3 +9,13 @@ Welcome to the 2018 경복고 자연! [(KyungBock_Python그룹 가기)](https://
 [[4회] 반복문(while, for)](https://github.com/mightyKsk/2018KyungBock/wiki/%5B4%ED%9A%8C%5D-%EB%B0%98%EB%B3%B5%EB%AC%B8(while,-for))
 
 [[5회] 거북이의 예술활동(turtle모듈)](https://github.com/mightyKsk/2018KyungBock/wiki/%5B5%ED%9A%8C%5D-%EA%B1%B0%EB%B6%81%EC%9D%B4%EC%9D%98-%EC%98%88%EC%88%A0%ED%99%9C%EB%8F%99(turtle%EB%AA%A8%EB%93%88))
+
+
+
+## [파이썬 설치]
+
+• 기본적인 파이썬만 설치
+[https://www.python.org/](https://www.python.org/) 
+
+• 아나콘다 설치 (다양한 라이브러리를 함께 설치 : Jupyter Notebook 포함)
+[https://www.anaconda.com/](https://www.anaconda.com/)
