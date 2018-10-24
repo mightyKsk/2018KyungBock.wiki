@@ -11,7 +11,7 @@ Welcome to the 2018 경복고 자연! [(KyungBock_Python그룹 가기)](https://
 
 [[5회] 거북이의 예술활동(turtle모듈)](https://github.com/mightyKsk/2018KyungBock/wiki/%5B5%ED%9A%8C%5D-%EA%B1%B0%EB%B6%81%EC%9D%B4%EC%9D%98-%EC%98%88%EC%88%A0%ED%99%9C%EB%8F%99(turtle%EB%AA%A8%EB%93%88))
 
-[[6회] 랜덤모듈의 활용](https://github.com/mightyKsk/2018KyungBock/blob/master/06_Python%20Basic_%EB%9E%9C%EB%8D%A4%EB%AA%A8%EB%93%88%EC%9D%98%ED%99%9C%EC%9A%A9.pdf)
+[[6회] 랜덤모듈의 활용](https://github.com/mightyKsk/2018KyungBock/wiki/%5B6%ED%9A%8C%5D-%EB%9E%9C%EB%8D%A4-%EB%AA%A8%EB%93%88%EC%9D%98-%ED%99%9C%EC%9A%A9)
 
 [7회] 시퀀스자료형(List, Dictionary, Tuple)
 
