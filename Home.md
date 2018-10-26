@@ -1,4 +1,4 @@
-Welcome to the 2018 경복고 자연! [(KyungBock_Python그룹 가기)](https://www.facebook.com/groups/kyungboak.python/)
+Welcome to the 2018 경복고 자연! [(KyungBock_Python 페이스북 그룹 가기)](https://www.facebook.com/groups/kyungboak.python/)
 
 ## [수업 목차]
 [1회] 컴퓨팅적 사고와 소프트웨어
