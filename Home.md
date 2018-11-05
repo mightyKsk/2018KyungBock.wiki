@@ -13,13 +13,13 @@ Welcome to the 2018 경복고 자연! [(KyungBock_Python 페이스북 그룹 가
 
 [[6회] 랜덤모듈의 활용](https://github.com/mightyKsk/2018KyungBock/wiki/%5B6%ED%9A%8C%5D-%EB%9E%9C%EB%8D%A4-%EB%AA%A8%EB%93%88%EC%9D%98-%ED%99%9C%EC%9A%A9)
 
-[7회] 시퀀스자료형(List, Dictionary, Tuple)
+[7회 : 11월 8일] 시퀀스자료형(List, Dictionary, Tuple)
 
-[8회] 파일사용하기
+[8회 : 11월 22일] 파일사용하기
 
-[9회] 데이터의 시각화
+[9회 : 11월 24일(토)] 데이터의 시각화
 
-[10회] 공공 데이터 분석 프로젝트 - 개별 프로젝트 완성
+[10회 : 11/28-29일] 공공 데이터 분석 프로젝트 - 개별 프로젝트 완성
 
 
 
