@@ -13,7 +13,7 @@ Welcome to the 2018 경복고 자연! [(KyungBock_Python 페이스북 그룹 가
 
 [[6회 : 10/25] 랜덤모듈의 활용](https://github.com/mightyKsk/2018KyungBock/wiki/%5B6%ED%9A%8C%5D-%EB%9E%9C%EB%8D%A4-%EB%AA%A8%EB%93%88%EC%9D%98-%ED%99%9C%EC%9A%A9)
 
-[7회 : 11/8] 시퀀스자료형(List, Dictionary, Tuple)
+[[7회 : 11/8] 시퀀스자료형(List, Dictionary, Tuple)](https://github.com/mightyKsk/2018KyungBock/blob/master/07_Python%20Basic_%EC%8B%9C%ED%80%80%EC%8A%A4%EC%9E%90%EB%A3%8C%ED%98%95(%EB%A6%AC%EC%8A%A4%ED%8A%B8%2C%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC).pdf)
 
 [8회 : 11/22] 파일사용하기
 
