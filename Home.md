@@ -16,6 +16,7 @@ Welcome to the 2018 경복고 자연! [(KyungBock_Python 페이스북 그룹 가
 [[7회 : 11/8] 시퀀스자료형(List, Dictionary, Tuple)](https://github.com/mightyKsk/2018KyungBock/wiki/%5B7%ED%9A%8C%5D-%EC%8B%9C%ED%80%80%EC%8A%A4-%EC%9E%90%EB%A3%8C%ED%98%95(%EB%A6%AC%EC%8A%A4%ED%8A%B8,-%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC))
 
 [[8회 : 11/22] 파일사용하기](https://github.com/mightyKsk/2018KyungBock/wiki/%5B8%ED%9A%8C%5D-%ED%8C%8C%EC%9D%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+
 [9회 : 11/24(토)] 데이터의 시각화
 
 [10회 : 11/28-29] 공공 데이터 분석 프로젝트 - 개별 프로젝트 완성
