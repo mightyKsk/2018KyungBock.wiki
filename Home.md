@@ -19,7 +19,7 @@ Welcome to the 2018 경복고 자연! [(KyungBock_Python 페이스북 그룹 가
 
 [[9회 : 11/24(토)] 데이터의 시각화](https://github.com/mightyKsk/2018KyungBock/wiki/%5B9%ED%9A%8C%5D-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98-%EC%8B%9C%EA%B0%81%ED%99%94)
 
-[10회 : 11/28-29] 공공 데이터 분석 프로젝트 - 개별 프로젝트 완성
+[[10회 : 11/28-29] 공공 데이터 분석 프로젝트 - 개별 프로젝트 완성](https://github.com/mightyKsk/2018KyungBock/blob/master/2018%EA%B2%BD%EB%B3%B5%EA%B3%A0_%EC%B5%9C%EC%A2%85%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%A0%9C%EC%A4%84(%EC%9D%91%EB%8B%B5).xlsx)
 
 
 
